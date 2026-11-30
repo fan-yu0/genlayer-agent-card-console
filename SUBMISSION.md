@@ -21,14 +21,15 @@ finalization, execution result checks, and a fresh read. It shows the
 capability mask, missing capabilities, auth scheme, transport security, source
 consistency, and round. The interface also offers public read-only inspection,
 Explorer links, responsive layouts, and a live sample. The repository includes
-contract source, tests, documentation, and GitHub Pages deployment.
+frontend tests, documentation, and GitHub Pages deployment; the underlying
+contract source is linked from the app and this submission.
 
 ## Links
 
-- Website: https://Fan-Yu0.github.io/genlayer-agent-card-console/
-- Repository: https://github.com/Fan-Yu0/genlayer-agent-card-console
+- Website: https://fan-yu0.github.io/genlayer-agent-card-console/
+- Repository: https://github.com/fan-yu0/genlayer-agent-card-console
 - Contract: https://explorer-studio.genlayer.com/address/0xF6313760bfb797CB05c5879Ebb6076054B938a3a
-- Underlying gate repo: https://github.com/Fan-Yu0/genlayer-agent-card-gate
+- Underlying gate repo: https://github.com/fan-yu0/genlayer-agent-card-gate
 
 ## Live sample
 

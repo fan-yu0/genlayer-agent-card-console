@@ -3,10 +3,10 @@
   "private": true,
   "version": "1.0.0",
   "description": "A GenLayer agent card conformance console backed by validator consensus.",
-  "homepage": "https://Fan-Yu0.github.io/genlayer-agent-card-console/",
+  "homepage": "https://fan-yu0.github.io/genlayer-agent-card-console/",
   "repository": {
     "type": "git",
-    "url": "https://github.com/Fan-Yu0/genlayer-agent-card-console.git"
+    "url": "https://github.com/fan-yu0/genlayer-agent-card-console.git"
   },
   "license": "MIT",
   "type": "module",

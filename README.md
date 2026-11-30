@@ -9,7 +9,7 @@ security through consensus, and records a deterministic **APPROVED /
 CONDITIONAL / BLOCKED / REVIEW REQUIRED** decision.
 
 This console is the frontend for the deployed
-[`genlayer-agent-card-gate`](https://github.com/Fan-Yu0/genlayer-agent-card-gate)
+[`genlayer-agent-card-gate`](https://github.com/fan-yu0/genlayer-agent-card-gate)
 Intelligent Contract.
 
 ## What it does
@@ -36,6 +36,7 @@ Intelligent Contract.
 - Contract: `0xF6313760bfb797CB05c5879Ebb6076054B938a3a`
 - Explorer: https://explorer-studio.genlayer.com/address/0xF6313760bfb797CB05c5879Ebb6076054B938a3a
 - Network: GenLayer StudioNet (gasless)
+- Live console: https://fan-yu0.github.io/genlayer-agent-card-console/
 
 ## Live sample
 

@@ -20,7 +20,7 @@
     "preview": "vite preview --host 0.0.0.0"
   },
   "dependencies": {
-    "genlayer-js": "^1.1.8",
+    "genlayer-js": "^2.2.0",
     "lucide-react": "^1.61.0",
     "react": "^19.3.1",
     "react-dom": "^19.3.1"

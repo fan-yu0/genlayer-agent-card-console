@@ -21,8 +21,9 @@ finalization, execution result checks, and a fresh read. It shows the
 capability mask, missing capabilities, auth scheme, transport security, source
 consistency, and round. The interface also offers public read-only inspection,
 Explorer links, responsive layouts, and a live sample. The submitted repository
-is self-contained: it includes the Intelligent Contract source, its direct-mode
-tests and examples, frontend tests, documentation, and GitHub Pages deployment.
+is self-contained: it includes the Intelligent Contract source, its 19
+direct-mode tests and examples, frontend tests, documentation, and GitHub Pages
+deployment.
 
 ## Links
 

@@ -10,7 +10,7 @@ export const GENLAYER_RPC_URL =
 export const EXPLORER_URL = 'https://explorer-studio.genlayer.com'
 export const CONTRACT_URL = EXPLORER_URL + '/address/' + CONTRACT_ADDRESS
 export const SOURCE_URL =
-  'https://github.com/fan-yu0/genlayer-agent-card-gate'
+  'https://github.com/fan-yu0/genlayer-agent-card-console/blob/master/contracts/agent_card_gate.py'
 export const POLICY_REFERENCE_URL =
   'https://a2a-protocol.org/latest/specification/'
 
@@ -19,9 +19,9 @@ export const SAMPLE_AGENT_ID = 'triage-agent'
 export const SAMPLE_FORM: AgentForm = {
   agentId: SAMPLE_AGENT_ID,
   agentCardUrl:
-    'https://raw.githubusercontent.com/fan-yu0/genlayer-agent-card-gate/master/examples/agent-card.json',
+    'https://raw.githubusercontent.com/fan-yu0/genlayer-agent-card-console/master/examples/agent-card.json',
   policyUrl:
-    'https://raw.githubusercontent.com/fan-yu0/genlayer-agent-card-gate/master/examples/registry-policy.md',
+    'https://raw.githubusercontent.com/fan-yu0/genlayer-agent-card-console/master/examples/registry-policy.md',
   requiredCapabilities: ['streaming', 'state_transition_history'],
   requireAuth: true,
 }

@@ -8,9 +8,11 @@ extracts the declared capabilities, authentication scheme, and transport
 security through consensus, and records a deterministic **APPROVED /
 CONDITIONAL / BLOCKED / REVIEW REQUIRED** decision.
 
-This console is the frontend for the deployed
-[`genlayer-agent-card-gate`](https://github.com/fan-yu0/genlayer-agent-card-gate)
-Intelligent Contract.
+The submitted repository is self-contained: it includes the deployed Intelligent
+Contract source at
+[`contracts/agent_card_gate.py`](./contracts/agent_card_gate.py), the registry
+examples, and the direct-mode contract tests under [`tests/direct`](./tests/direct),
+alongside the React console.
 
 ## What it does
 
@@ -35,6 +37,8 @@ Intelligent Contract.
 
 - Contract: `0xF6313760bfb797CB05c5879Ebb6076054B938a3a`
 - Explorer: https://explorer-studio.genlayer.com/address/0xF6313760bfb797CB05c5879Ebb6076054B938a3a
+- Contract source: [`contracts/agent_card_gate.py`](./contracts/agent_card_gate.py)
+- Contract tests: [`tests/direct`](./tests/direct)
 - Network: GenLayer StudioNet (gasless)
 - Live console: https://fan-yu0.github.io/genlayer-agent-card-console/
 

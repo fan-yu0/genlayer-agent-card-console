@@ -20,16 +20,17 @@ handles the full transaction lifecycle: wallet signing, submitted hash,
 finalization, execution result checks, and a fresh read. It shows the
 capability mask, missing capabilities, auth scheme, transport security, source
 consistency, and round. The interface also offers public read-only inspection,
-Explorer links, responsive layouts, and a live sample. The repository includes
-frontend tests, documentation, and GitHub Pages deployment; the underlying
-contract source is linked from the app and this submission.
+Explorer links, responsive layouts, and a live sample. The submitted repository
+is self-contained: it includes the Intelligent Contract source, its direct-mode
+tests and examples, frontend tests, documentation, and GitHub Pages deployment.
 
 ## Links
 
 - Website: https://fan-yu0.github.io/genlayer-agent-card-console/
 - Repository: https://github.com/fan-yu0/genlayer-agent-card-console
 - Contract: https://explorer-studio.genlayer.com/address/0xF6313760bfb797CB05c5879Ebb6076054B938a3a
-- Underlying gate repo: https://github.com/fan-yu0/genlayer-agent-card-gate
+- Contract source: https://github.com/fan-yu0/genlayer-agent-card-console/blob/master/contracts/agent_card_gate.py
+- Contract tests: https://github.com/fan-yu0/genlayer-agent-card-console/tree/master/tests/direct
 
 ## Live sample
 
